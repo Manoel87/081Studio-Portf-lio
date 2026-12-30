@@ -645,3 +645,27 @@ h3 { font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
   .team-card .tags { gap: 5px; padding-top: 12px; }
   .team-card .tag { font-size: .56rem; padding: 3px 7px; letter-spacing: .03em; }
 }
+/* ===== Cards de projeto — padrão único limpo (29/12/2026) ===== */
+.grid-projects { align-items: stretch; }
+.project { height: 100%; border-radius: 20px; }
+.project-media { aspect-ratio: 8 / 5; flex: none; }
+.project-media img { object-fit: cover; object-position: top center; }
+.project-body { padding: 22px 24px 26px; }
+.project-body .project-cat { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; }
+.project-body h3 {
+  font-size: 1.28rem; line-height: 1.25; margin: 6px 0 10px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: 2.5em;
+}
+.project-body > p:not(.project-cat) {
+  font-size: .95rem; line-height: 1.6; color: var(--muted);
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: 6.4em;
+}
+.project-body .tags { margin: 16px 0 22px; min-height: 34px; align-content: flex-start; }
+.project-body .btn { margin-top: auto; }
+@media (max-width: 560px) {
+  .project-body { padding: 20px 20px 24px; }
+  .project-body h3 { min-height: 0; }
+  .project-body > p:not(.project-cat) { min-height: 0; }
+}
